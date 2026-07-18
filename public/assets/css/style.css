@@ -1,0 +1,412 @@
+:root,
+[data-theme="gold"] {
+    --bg-dark: #0a0a0a;
+    --bg-surface: rgba(255, 255, 255, 0.03);
+    --bg-card: rgba(255, 255, 255, 0.05);
+    --bg-elevated: #141414;
+
+    --border-color: rgba(212, 175, 55, 0.15);
+    --border-hover: rgba(212, 175, 55, 0.3);
+
+    --accent: #d4af37;
+    --accent-light: #fbeea0;
+    --accent-dark: #aa8620;
+    --accent-bg: rgba(212, 175, 55, 0.1);
+    --accent-bg-hover: rgba(212, 175, 55, 0.18);
+
+    --text-primary: #f5f5f5;
+    --text-heading: #ffffff;
+    --text-muted: #a3a3a3;
+    --text-soft: #d4d4d4;
+
+    --hover-bg: rgba(255, 255, 255, 0.04);
+    --hover-bg-strong: rgba(255, 255, 255, 0.08);
+    --danger: #ff4c4c;
+    --danger-bg: rgba(255, 76, 76, 0.12);
+
+    --scrollbar-thumb: rgba(212, 175, 55, 0.3);
+    --gold-gradient: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    --input-bg: rgba(0, 0, 0, 0.4);
+    --focus-ring: rgba(212, 175, 55, 0.25);
+}
+
+
+
+/* --- 6. Light Theme (Clean, Crisp) --- */
+[data-theme="light"] {
+    --bg-dark: #f8fafc;
+    --bg-surface: rgba(255, 255, 255, 0.6);
+    --bg-card: #ffffff;
+    --bg-elevated: #ffffff;
+
+    --border-color: rgba(15, 23, 42, 0.08);
+    --border-hover: rgba(15, 23, 42, 0.15);
+
+    --accent: #0f172a;
+    --accent-light: #334155;
+    --accent-dark: #020617;
+    --accent-bg: rgba(15, 23, 42, 0.04);
+    --accent-bg-hover: rgba(15, 23, 42, 0.08);
+
+    --text-primary: #334155;
+    --text-heading: #0f172a;
+    --text-muted: #64748b;
+    --text-soft: #94a3b8;
+
+    --hover-bg: rgba(0, 0, 0, 0.03);
+    --hover-bg-strong: rgba(0, 0, 0, 0.06);
+    --danger: #ef4444;
+    --danger-bg: rgba(239, 68, 68, 0.1);
+
+    --scrollbar-thumb: rgba(15, 23, 42, 0.15);
+    --gold-gradient: linear-gradient(135deg, #1e293b 0%, #475569 50%, #0f172a 100%);
+    --input-bg: #ffffff;
+    --focus-ring: rgba(15, 23, 42, 0.15);
+}
+
+/* =========================================
+   BASE STYLES
+========================================= */
+
+body,
+html {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    overflow: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+}
+
+.h-full {
+    height: 100% !important;
+}
+
+.w-full {
+    width: 100% !important;
+}
+
+/* =========================================
+   PREMIUM EFFECTS (Glassmorphism & Gradients)
+========================================= */
+
+.glass {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-theme="dark"] .glass,
+:root:not([data-theme="light"]) .glass {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.gold-gradient {
+    background: var(--gold-gradient);
+}
+
+/* =========================================
+   SCROLLBAR & LAYOUT
+========================================= */
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 10px;
+}
+
+@media (max-width: 1024px) {
+    .sidebar-closed {
+        transform: translateX(100%);
+    }
+
+    .sidebar-open {
+        transform: translateX(0);
+    }
+}
+
+/* =========================================
+   UTILITY CLASSES
+========================================= */
+
+.t-heading {
+    color: var(--text-heading) !important;
+}
+
+.t-primary {
+    color: var(--text-primary) !important;
+}
+
+.t-muted {
+    color: var(--text-muted) !important;
+}
+
+.t-soft {
+    color: var(--text-soft) !important;
+}
+
+.t-accent {
+    color: var(--accent) !important;
+}
+
+.t-danger {
+    color: var(--danger) !important;
+}
+
+.t-light {
+    color: var(--bg-dark) !important;
+}
+
+.bg-elevated {
+    background-color: var(--bg-elevated);
+}
+
+.bg-card {
+    background: var(--bg-card);
+}
+
+.bg-accent {
+    background: var(--accent-bg);
+}
+
+.bg-danger {
+    background: var(--danger-bg);
+}
+
+.hover-bg:hover {
+    background: var(--hover-bg);
+}
+
+.hover-bg-strong:hover {
+    background: var(--hover-bg-strong);
+}
+
+.hover-accent:hover {
+    background: var(--accent-bg-hover);
+    color: var(--accent);
+}
+
+.hover-danger:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+.border-theme {
+    border-color: var(--border-color);
+}
+
+.border-theme:hover {
+    border-color: var(--border-hover);
+}
+
+/* =========================================
+   COMPONENTS
+========================================= */
+
+.dropdown-menu {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.theme-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    color: var(--text-primary);
+    font-size: 13px;
+    border: none;
+    background: transparent;
+    width: 100%;
+    text-align: start;
+}
+
+.theme-option:hover {
+    background: var(--hover-bg-strong);
+}
+
+.theme-option.active {
+    background: var(--accent-bg);
+    color: var(--accent);
+}
+
+.theme-swatch {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="light"] .theme-swatch {
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+.theme-check {
+    opacity: 0;
+    transition: opacity 0.15s;
+    color: var(--accent);
+}
+
+.theme-option.active .theme-check {
+    opacity: 1;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    border-radius: 1rem;
+    color: var(--text-muted);
+    transition: background 0.2s ease, color 0.2s ease;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    background: var(--hover-bg-strong);
+    color: var(--text-heading);
+}
+
+.nav-link-active {
+    background: var(--accent-bg);
+    color: var(--accent);
+}
+
+.nav-link-active:hover {
+    background: var(--accent-bg-hover);
+    color: var(--accent);
+}
+
+.nav-link-danger {
+    color: var(--danger);
+    opacity: 0.75;
+}
+
+.nav-link-danger:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+    opacity: 1;
+}
+
+.btn-edit {
+    background-color: rgba(16, 185, 129, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out !important;
+    margin: 0 !important;
+}
+
+.btn-edit:hover {
+    background-color: #14532d;
+    color: #ffffff !important;
+}
+
+.btn-delete {
+    background-color: rgba(239, 68, 68, 0.05);
+    color: var(--danger);
+    border: 1px solid rgba(233, 108, 108, 0.05);
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out !important;
+    margin: 0 !important;
+}
+
+.btn-delete:hover {
+    background-color: #ef4444;
+    color: #ffffff !important;
+}
+
+.shadow_btn {
+    box-shadow: 0 8px 24px -8px var(--focus-ring);
+}
+
+nav::-webkit-scrollbar {
+    display: none;
+}
+
+nav {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* ===================================================
+   FORM INPUTS & SELECTS STYLE
+=================================================== */
+
+select,
+input,
+textarea {
+    background-color: var(--bg-surface) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+select option {
+    background-color: var(--bg-elevated) !important;
+    color: var(--text-primary) !important;
+    padding: 12px;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+    outline: none !important;
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 15px var(--focus-ring) !important;
+}
+
+select option:hover,
+select option:focus,
+select option:active,
+select option:checked {
+    background-color: var(--accent-bg) !important;
+    color: var(--accent) !important;
+}
+
+.upload-box {
+    border: 2px dashed var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+}
+
+.invoice-paper {
+    background: white;
+    color: #1a1a1a;
+    position: relative;
+}
+
+.invoice-paper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 6px;
+    background: var(--accent);
+}
+
+/* ===================================================
+   BRAND AVATAR PERFECT CONTRAST FIX
+=================================================== */
+
+/* كلاس مخصص لضمان إضاءة ونقاء النص فوق الجريدينت في كل الأوضاع */
+.brand-avatar {
+    color: #ffffff !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}

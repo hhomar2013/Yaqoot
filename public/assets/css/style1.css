@@ -1,0 +1,581 @@
+/* =========================================
+   PREMIUM THEMES CONFIGURATION (V2 - Refined Shadows)
+========================================= */
+
+/* --- 1. Gold Theme (Luxury & Elegant) - Default --- */
+:root,
+[data-theme="gold"] {
+    --bg-dark: #0a0a0a;
+    --bg-surface: rgba(255, 255, 255, 0.03);
+    --bg-card: rgba(255, 255, 255, 0.05);
+    --bg-elevated: #141414;
+
+    --border-color: rgba(212, 175, 55, 0.15);
+    --border-hover: rgba(212, 175, 55, 0.3);
+
+    --accent: #d4af37;
+    --accent-light: #fbeea0;
+    --accent-dark: #aa8620;
+    --accent-bg: rgba(212, 175, 55, 0.1);
+    --accent-bg-hover: rgba(212, 175, 55, 0.18);
+
+    --text-primary: #f5f5f5;
+    --text-heading: #ffffff;
+    --text-muted: #a3a3a3;
+    --text-soft: #d4d4d4;
+
+    --hover-bg: rgba(255, 255, 255, 0.04);
+    --hover-bg-strong: rgba(255, 255, 255, 0.08);
+    --danger: #ff4c4c;
+    --danger-bg: rgba(255, 76, 76, 0.12);
+
+    --scrollbar-thumb: rgba(212, 175, 55, 0.3);
+    --gold-gradient: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    --input-bg: rgba(0, 0, 0, 0.4);
+    --focus-ring: rgba(212, 175, 55, 0.25);
+}
+
+/* --- 2. Blue Theme (Modern Tech & SaaS) --- */
+[data-theme="blue"] {
+    --bg-dark: #020617;
+    --bg-surface: rgba(59, 130, 246, 0.04);
+    --bg-card: rgba(59, 130, 246, 0.08);
+    --bg-elevated: #0f172a;
+
+    --border-color: rgba(59, 130, 246, 0.15);
+    --border-hover: rgba(59, 130, 246, 0.3);
+
+    --accent: #3b82f6;
+    --accent-light: #60a5fa;
+    --accent-dark: #2563eb;
+    --accent-bg: rgba(59, 130, 246, 0.12);
+    --accent-bg-hover: rgba(59, 130, 246, 0.2);
+
+    --text-primary: #e2e8f0;
+    --text-heading: #f8fafc;
+    --text-muted: #64748b;
+    --text-soft: #94a3b8;
+
+    --hover-bg: rgba(59, 130, 246, 0.05);
+    --hover-bg-strong: rgba(59, 130, 246, 0.1);
+    --danger: #fb7185;
+    --danger-bg: rgba(251, 113, 133, 0.12);
+
+    --scrollbar-thumb: rgba(59, 130, 246, 0.3);
+    --gold-gradient: linear-gradient(135deg, #2563eb 0%, #60a5fa 50%, #1d4ed8 100%);
+    --input-bg: rgba(2, 6, 23, 0.6);
+    --focus-ring: rgba(59, 130, 246, 0.25);
+}
+
+/* --- 3. Emerald Theme (Finance & Growth) --- */
+[data-theme="emerald"] {
+    --bg-dark: #022c22;
+    --bg-surface: rgba(16, 185, 129, 0.04);
+    --bg-card: rgba(16, 185, 129, 0.08);
+    --bg-elevated: #064e3b;
+
+    --border-color: rgba(16, 185, 129, 0.15);
+    --border-hover: rgba(16, 185, 129, 0.3);
+
+    --accent: #10b981;
+    --accent-light: #34d399;
+    --accent-dark: #059669;
+    --accent-bg: rgba(16, 185, 129, 0.12);
+    --accent-bg-hover: rgba(16, 185, 129, 0.2);
+
+    --text-primary: #d1fae5;
+    --text-heading: #ecfdf5;
+    --text-muted: #6ee7b7;
+    --text-soft: #a7f3d0;
+
+    --hover-bg: rgba(16, 185, 129, 0.05);
+    --hover-bg-strong: rgba(16, 185, 129, 0.1);
+    --danger: #f87171;
+    --danger-bg: rgba(248, 113, 113, 0.12);
+
+    --scrollbar-thumb: rgba(16, 185, 129, 0.3);
+    --gold-gradient: linear-gradient(135deg, #059669 0%, #34d399 50%, #047857 100%);
+    --input-bg: rgba(2, 44, 34, 0.6);
+    --focus-ring: rgba(16, 185, 129, 0.25);
+}
+
+/* --- 4. Purple Theme (Creative & Mystical) --- */
+[data-theme="purple"] {
+    --bg-dark: #0f0a1c;
+    --bg-surface: rgba(139, 92, 246, 0.05);
+    --bg-card: rgba(139, 92, 246, 0.09);
+    --bg-elevated: #1e1438;
+
+    --border-color: rgba(139, 92, 246, 0.15);
+    --border-hover: rgba(139, 92, 246, 0.3);
+
+    --accent: #8b5cf6;
+    --accent-light: #a78bfa;
+    --accent-dark: #6d28d9;
+    --accent-bg: rgba(139, 92, 246, 0.12);
+    --accent-bg-hover: rgba(139, 92, 246, 0.2);
+
+    --text-primary: #eaddff;
+    --text-heading: #f5f3ff;
+    --text-muted: #a78bfa;
+    --text-soft: #c4b5fd;
+
+    --hover-bg: rgba(139, 92, 246, 0.05);
+    --hover-bg-strong: rgba(139, 92, 246, 0.1);
+    --danger: #fb7185;
+    --danger-bg: rgba(251, 113, 133, 0.12);
+
+    --scrollbar-thumb: rgba(139, 92, 246, 0.3);
+    --gold-gradient: linear-gradient(135deg, #7c3aed 0%, #a78bfa 50%, #5b21b6 100%);
+    --input-bg: rgba(15, 10, 28, 0.6);
+    --focus-ring: rgba(139, 92, 246, 0.25);
+}
+
+/* --- 5. Rose Theme (Passionate & Vibrant) --- */
+[data-theme="rose"] {
+    --bg-dark: #1a050f;
+    --bg-surface: rgba(244, 63, 94, 0.04);
+    --bg-card: rgba(244, 63, 94, 0.08);
+    --bg-elevated: #330a1e;
+
+    --border-color: rgba(244, 63, 94, 0.15);
+    --border-hover: rgba(244, 63, 94, 0.3);
+
+    --accent: #f43f5e;
+    --accent-light: #fb7185;
+    --accent-dark: #be123c;
+    --accent-bg: rgba(244, 63, 94, 0.12);
+    --accent-bg-hover: rgba(244, 63, 94, 0.2);
+
+    --text-primary: #ffe4e6;
+    --text-heading: #fff1f2;
+    --text-muted: #fda4af;
+    --text-soft: #fecdd3;
+
+    --hover-bg: rgba(244, 63, 94, 0.05);
+    --hover-bg-strong: rgba(244, 63, 94, 0.1);
+    --danger: #ef4444;
+    --danger-bg: rgba(239, 68, 68, 0.12);
+
+    --scrollbar-thumb: rgba(244, 63, 94, 0.3);
+    --gold-gradient: linear-gradient(135deg, #e11d48 0%, #fb7185 50%, #9f1239 100%);
+    --input-bg: rgba(26, 5, 15, 0.6);
+    --focus-ring: rgba(244, 63, 94, 0.25);
+}
+
+/* --- 6. Light Theme (Clean, Crisp) --- */
+[data-theme="light"] {
+    --bg-dark: #f8fafc;
+    --bg-surface: rgba(255, 255, 255, 0.6);
+    --bg-card: #ffffff;
+    --bg-elevated: #ffffff;
+
+    --border-color: rgba(15, 23, 42, 0.08);
+    --border-hover: rgba(15, 23, 42, 0.15);
+
+    --accent: #0f172a;
+    --accent-light: #334155;
+    --accent-dark: #020617;
+    --accent-bg: rgba(15, 23, 42, 0.04);
+    --accent-bg-hover: rgba(15, 23, 42, 0.08);
+
+    --text-primary: #334155;
+    --text-heading: #0f172a;
+    --text-muted: #64748b;
+    --text-soft: #94a3b8;
+
+    --hover-bg: rgba(0, 0, 0, 0.03);
+    --hover-bg-strong: rgba(0, 0, 0, 0.06);
+    --danger: #ef4444;
+    --danger-bg: rgba(239, 68, 68, 0.1);
+
+    --scrollbar-thumb: rgba(15, 23, 42, 0.15);
+    --gold-gradient: linear-gradient(135deg, #1e293b 0%, #475569 50%, #0f172a 100%);
+    --input-bg: #ffffff;
+    --focus-ring: rgba(15, 23, 42, 0.15);
+}
+
+/* =========================================
+   BASE STYLES
+========================================= */
+
+body,
+html {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    overflow: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+}
+
+.h-full {
+    height: 100% !important;
+}
+
+.w-full {
+    width: 100% !important;
+}
+
+/* =========================================
+   PREMIUM EFFECTS (Glassmorphism & Gradients)
+========================================= */
+
+.glass {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gold-gradient {
+    background: var(--gold-gradient);
+}
+
+/* =========================================
+   SCROLLBAR & LAYOUT
+========================================= */
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 10px;
+}
+
+@media (max-width: 1024px) {
+    .sidebar-closed {
+        transform: translateX(100%);
+    }
+
+    .sidebar-open {
+        transform: translateX(0);
+    }
+}
+
+/* =========================================
+   UTILITY CLASSES (Colors, Backgrounds, Borders)
+========================================= */
+
+/* Text Colors */
+.t-heading {
+    color: var(--text-heading);
+}
+
+.t-primary {
+    color: var(--text-primary);
+}
+
+.t-muted {
+    color: var(--text-muted);
+}
+
+.t-soft {
+    color: var(--text-soft);
+}
+
+.t-accent {
+    color: var(--accent);
+}
+
+.t-danger {
+    color: var(--danger);
+}
+
+.t-light {
+    color: var(--bg-dark);
+}
+
+/* Backgrounds */
+.bg-elevated {
+    background-color: var(--bg-elevated);
+}
+
+.bg-card {
+    background: var(--bg-card);
+}
+
+.bg-accent {
+    background: var(--accent-bg);
+}
+
+.bg-danger {
+    background: var(--danger-bg);
+}
+
+/* Hovers */
+.hover-bg:hover {
+    background: var(--hover-bg);
+}
+
+.hover-bg-strong:hover {
+    background: var(--hover-bg-strong);
+}
+
+.hover-accent:hover {
+    background: var(--accent-bg-hover);
+    color: var(--accent);
+}
+
+.hover-danger:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+/* Borders */
+.border-theme {
+    border-color: var(--border-color);
+}
+
+.border-theme:hover {
+    border-color: var(--border-hover);
+}
+
+/* Inputs */
+.input-theme {
+    background: var(--input-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-theme::placeholder {
+    color: var(--text-muted);
+}
+
+.input-theme:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+/* =========================================
+   COMPONENTS (Dropdowns, Navbars, Buttons)
+========================================= */
+
+/* Dropdown Menu */
+.dropdown-menu {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-color);
+}
+
+/* Theme Switcher */
+.theme-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    color: var(--text-primary);
+    font-size: 13px;
+    border: none;
+    background: transparent;
+    width: 100%;
+    text-align: start;
+}
+
+.theme-option:hover {
+    background: var(--hover-bg-strong);
+}
+
+.theme-option.active {
+    background: var(--accent-bg);
+    color: var(--accent);
+}
+
+.theme-swatch {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="light"] .theme-swatch {
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+.theme-check {
+    opacity: 0;
+    transition: opacity 0.15s;
+    color: var(--accent);
+}
+
+.theme-option.active .theme-check {
+    opacity: 1;
+}
+
+/* Navbar Links */
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    border-radius: 1rem;
+    color: var(--text-muted);
+    transition: background 0.2s ease, color 0.2s ease;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    background: var(--hover-bg-strong);
+    color: var(--text-heading);
+}
+
+.nav-link-active {
+    background: var(--accent-bg);
+    color: var(--accent);
+}
+
+.nav-link-active:hover {
+    background: var(--accent-bg-hover);
+    color: var(--accent);
+}
+
+.nav-link-danger {
+    color: var(--danger);
+    opacity: 0.75;
+}
+
+.nav-link-danger:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+    opacity: 1;
+}
+
+/* Buttons */
+.btn-edit {
+    background-color: rgba(16, 185, 129, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.group:hover .btn-edit {
+    background-color: #14532d;
+    color: #ffffff;
+}
+
+.btn-delete {
+    background-color: rgba(239, 68, 68, 0.05);
+    color: var(--danger);
+    border: 1px solid rgba(233, 108, 108, 0.05);
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out !important;
+    margin: 0 !important;
+}
+
+.group:hover .btn-delete {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+/* Shadows */
+.shadow_btn {
+    box-shadow: 0 8px 24px -8px var(--focus-ring);
+}
+
+
+/* إخفاء شريط التمرير للمتصفحات القائمة على Webkit (Chrome, Safari, Edge) */
+nav::-webkit-scrollbar {
+    display: none;
+}
+
+/* إخفاء شريط التمرير لمتصفح Firefox */
+nav {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+
+input,
+select,
+textarea {
+    background: var(--bg-surface) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: var(--text-primary) !important;
+}
+
+input:focus {
+    border-color: var(--accent) !important;
+    outline: none;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+.upload-box {
+    border: 2px dashed rgba(212, 175, 55, 0.2);
+    transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+    border-color: #d4af37;
+    background: rgba(212, 175, 55, 0.05);
+}
+
+/* ===================================================
+   الحل النهائي لحقول الإدخال والقوائم المنسدلة (Dropdowns)
+   =================================================== */
+
+/* تطبيق عام على جميع حقول الإدخال والقوائم في النظام */
+select,
+input,
+textarea {
+    background-color: var(--bg-dark) !important;
+    /* تجبر الحقل على أخذ لون خلفية الثيم الداكنة النشطة */
+    color: var(--text-primary) !important;
+    /* لون النص الأساسي للثيم */
+    border: 1px solid var(--border-color) !important;
+}
+
+/* حل مشكلة خلفية الـ Options المنسدلة في المتصفحات */
+select option {
+    background-color: var(--bg-elevated) !important;
+    /* استخدام لون السطح المرتفع أو الداكن للثيم */
+    color: var(--text-primary) !important;
+    padding: 12px;
+    /* تحسين المساحة الداخلية داخل القائمة المنسدلة */
+}
+
+/* تخصيص مظهر الحقول عند عمل Focus (الضغط داخل الحقل) */
+select:focus,
+input:focus,
+textarea:focus {
+    border-color: var(--accent) !important;
+    /* يضيء بلون الذهب أو الزمرد حسب الثيم */
+    box-shadow: 0 0 0 3px var(--focus-ring) !important;
+}
+
+/* تحسين مظهر الخيار المختار أو الذي يقف عليه الماوس (في المتصفحات الداعمة) */
+select option:hover,
+select option:focus,
+select option:active,
+select option:checked {
+    background-color: var(--accent-bg) !important;
+    /* يأخذ خلفية شفافة من لون البراند الفاخر */
+    color: var(--accent) !important;
+    /* يصبح النص بلون البراند (ذهبي، أزرق..) */
+}
+
+.invoice-paper {
+    background: white;
+    color: #1a1a1a;
+    position: relative;
+}
+
+.invoice-paper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 6px;
+    background: var(--accent);
+}
